@@ -1,0 +1,27 @@
+/* Базові налаштування */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#quiz-screen{
+    
+}
+.dhide{
+    display: block;
+}
+.hide{
+    display: none;
+}
+.correct{
+    background-color: rgb(6,72,58);
+}
+.wrong{
+    background-color: rgb(150,0,50);
+}
